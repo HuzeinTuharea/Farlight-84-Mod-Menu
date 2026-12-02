@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FarlightRootESP" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#C62828</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#EF5350</item>
+        <item name="android:windowBackground">#0E1015</item>
+        <item name="android:statusBarColor">#0E1015</item>
+        <item name="android:navigationBarColor">#0E1015</item>
+    </style>
+</resources>
